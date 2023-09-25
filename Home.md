@@ -1,3 +1,3 @@
 Welcome to the pta-parser wiki!
 
-[Reference Material]
+[Reference Material](./references.md)
