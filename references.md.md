@@ -2,7 +2,9 @@
 
 ## The Big 3 Apps
 
-[Ledger](https://ledger-cli.org/)&nbsp; | &nbsp[hledger](https://hledger.org/)&nbsp; | &nbsp[beancount](https://beancount.github.io/)
+- [Ledger](https://ledger-cli.org/)
+- [hledger](https://hledger.org/)
+- [beancount](https://beancount.github.io/)
 
 ### Comparisons
 
